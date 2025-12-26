@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkyWay Travel | Contact</title>
+    <link rel="icon" href="favicon.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header page-hero contact-hero">
+      <nav class="navbar">
+        <div class="container nav-box">
+          <a href="index.html" class="logo">
+            <img src="img/logo.png" alt="SkyWay Logo" />
+          </a>
+
+          <button class="menu-btn" id="menuBtn" type="button">&#9776;</button>
+
+          <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="trips.html">Trips</a></li>
+            <li><a href="offers.html">Offers</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="container hero-text">
+        <span class="hero-tag">Get In Touch</span>
+        <h1>Contact SkyWay</h1>
+        <p>
+          Ask about booking, offers, or custom travel plans. We usually reply
+          within 24 hours.
+        </p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container contact-box">
+        <div class="contact-info">
+          <h2>Let us plan your next trip</h2>
+          <p>
+            Tell us where you want to go, your dates, and your budget. Our team
+            will help you find the best option.
+          </p>
+
+          <div class="info-list">
+            <div class="info-box">
+              <img src="img/location.png" alt="Location" />
+              <div>
+                <h3>Address</h3>
+                <span>467 Honeymoon Street, Maldives</span>
+              </div>
+            </div>
+
+            <div class="info-box">
+              <img src="img/phone.png" alt="Phone" />
+              <div>
+                <h3>Phone</h3>
+                <a href="tel:+1234567890">+1 234 567 890</a>
+              </div>
+            </div>
+
+            <div class="info-box">
+              <img src="img/email.png" alt="Email" />
+              <div>
+                <h3>Email</h3>
+                <a href="mailto:info@skyway.com">info@skyway.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-box">
+          <h2>Send Message</h2>
+          <p class="form-note">Fields with * are required.</p>
+
+          <form id="contactForm" class="contact-form">
+            <label for="fullName">Full Name *</label>
+            <input id="fullName" type="text" required />
+
+            <label for="email">Email *</label>
+            <input id="email" type="email" required />
+
+            <label for="topic">Topic *</label>
+            <select id="topic" required>
+              <option value="" selected disabled>Select a topic</option>
+              <option value="trip-booking">Trip Booking</option>
+              <option value="offer-request">Offer Request</option>
+              <option value="custom-plan">Custom Plan</option>
+              <option value="general-question">General Question</option>
+            </select>
+
+            <label for="message">Message *</label>
+            <textarea id="message" required></textarea>
+
+            <button class="btn" type="submit">Send Message</button>
+            <p id="formMessage" class="form-message"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gray-bg">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <h3>Looking for travel ideas?</h3>
+            <p>Check our trips and offers first, then send us a message.</p>
+          </div>
+          <div class="hero-btns">
+            <a href="trips.html" class="btn">View Trips</a>
+            <a href="offers.html" class="btn btn-outline">View Offers</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2025 <span>SkyWay Travel</span>. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
